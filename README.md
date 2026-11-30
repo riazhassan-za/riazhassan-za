@@ -38,7 +38,8 @@ Small, focused tools Riaz built out of personal need. Mostly for Windows, all fr
 - SAP HANA: Modelling and Implementation
 - SAP BusinessObjects Data Integrator
 
-## Career history
+<details>
+<summary><b>Career history</b></summary>
 
 | When | Role | Summary |
 |---|---|---|
@@ -51,11 +52,11 @@ Small, focused tools Riaz built out of personal need. Mostly for Windows, all fr
 | 2004 – 2008 | Senior Software Developer (.NET) | Built eBilling, real-time stock-market data feeds and business communication products for an ISP. |
 | 2004 | Senior Microsoft Developer (contract) | C# web and desktop apps, including software asset management and content admin systems. |
 | 2001 – 2004 | Senior Internet Development Consultant | Custom web apps, databases and reporting for clients in South Africa and the UK. |
-| 2000 – 2001 | Senior Microsoft Developer (contract) | Intranet applications with ASP, SQL Server and Exchange. |
-| 2000 | Internet Developer (contract) | Rewrote a consumer rewards website to fix cross-browser and performance issues. |
-| 2000 | WML Developer (contract) | Built a WAP e-commerce site on an existing content management system. |
+| 2000 – 2001 | Web & Microsoft Developer (contracts) | Intranet apps (ASP, SQL Server, Exchange), a WAP e-commerce site, and a cross-browser rewrite of a consumer rewards website. |
 | 1999 – 2000 | Development Team Lead | Started as a junior and went on to lead a team running 23 websites. |
 | 1999 | Production Manager, campus radio | Recorded demos, produced adverts and jingles, and compiled station playlists. |
+
+</details>
 
 ---
 
