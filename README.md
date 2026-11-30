@@ -31,20 +31,8 @@ Riaz enjoys the whole job: designing something from scratch, writing efficient c
 
 </details>
 
-## Open-source projects
-
-Small, focused tools Riaz built out of personal need. Mostly for Windows, all free.
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**openvncviewer**](https://github.com/riazhassan-za/openvncviewer) | A VNC viewer for 64-bit Windows that works with macOS Screen Sharing and standard VNC servers, and scales the remote desktop to fit the window. | Python |
-| [**openstreaming**](https://github.com/riazhassan-za/openstreaming) | Streams Windows system audio to VLC over HTTP. No drivers, no installer, no admin rights. | C# |
-| [**openimageviewer**](https://github.com/riazhassan-za/openimageviewer) | A simple, minimalist image viewer for Windows. | C# |
-| [**openyt2mp3**](https://github.com/riazhassan-za/openyt2mp3) | Downloads YouTube videos, playlists and channels as tagged MP3s on Windows. Built on yt-dlp. | Python |
-| [**opengltracker**](https://github.com/riazhassan-za/opengltracker) | Tracks the glycemic load (not just GI) of what you eat, per meal and per day. Runs on Android and the web. | Dart / Flutter |
-
 📄 **[Career history](RESUME.md)**: a one-line summary of every role since 1999.
 
 ---
 
-<sub>Issues and pull requests on any of the projects above are welcome.</sub>
+<sub>Issues and pull requests on any of the projects below are welcome.</sub>
